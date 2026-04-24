@@ -119,7 +119,8 @@ A gate below the sigmoid midpoint means `gate_score < 0` — the sparsity signal
 
 ## 6. Gate Value Distribution (Best Model: λ = 0.1)
 
-*(See `gate_distribution.png`)*
+<img width="2084" height="740" alt="gate_distribution" src="https://github.com/user-attachments/assets/0861fb75-33e6-4325-a994-4cbf0b902113" />
+
 
 The distribution for λ = 0.1 shows the majority of gate values concentrated below 0.5 (75.9% of all gates), with a long tail toward 1.0 representing the small fraction of gates the network chose to keep active. The dashed red threshold line clearly separates the pruned population from the active one.
 
@@ -129,7 +130,7 @@ This distribution confirms the self-pruning mechanism is working: the network ha
 
 ## 7. Training Dynamics
 
-*(See `training_curves.png`)*
+<img width="2535" height="740" alt="training_curves" src="https://github.com/user-attachments/assets/d6a00a90-2d87-43d8-836c-697929a779db" />
 
 - **CE Loss** converges similarly for all λ — the classification objective is achieved regardless of pruning pressure.
 - **Test Accuracy** curves for all three λ values track closely, confirming pruning does not degrade generalisation.
